@@ -27,7 +27,7 @@ const Orators = () => {
           Meet Our Distinguished Orators
         </h2>
         <p className="w-full md:w-2/3 text-sm md:text-base text-slate-600">
-International nurses, healthcare practitioners, and clinical innovators advancing evidence-based practice, digital health, and professional excellence at NURSESUMMIT-2026.
+International nurses, healthcare practitioners, and clinical innovators advancing evidence-based practice, digital health, and professional excellence at NURSESUMMIT-2027.
         </p>
       </div>
 

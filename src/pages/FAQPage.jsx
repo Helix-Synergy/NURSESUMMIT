@@ -10,22 +10,22 @@ const faqLinks = {
 
 export const faqData = [
   {
-    question: "What is NURSESUMMIT-2026?",
+    question: "What is NURSESUMMIT-2027?",
     answer:
-      "NURSESUMMIT-2026, officially titled the “Nursing & Nurse Practices Conclave”, is a premier international healthcare conference organized by Helix Conferences. The conclave brings together nurses, clinicians, educators, healthcare leaders, researchers, and policymakers to advance nursing practices, clinical excellence, innovation, and patient-centered care.",
+      "NURSESUMMIT-2027, officially titled the “Nursing & Nurse Practices Conclave”, is a premier international healthcare conference organized by Helix Conferences. The conclave brings together nurses, clinicians, educators, healthcare leaders, researchers, and policymakers to advance nursing practices, clinical excellence, innovation, and patient-centered care.",
   },
   {
-    question: "When and where will NURSESUMMIT-2026 take place?",
+    question: "When and where will NURSESUMMIT-2027 take place?",
     answer:
-      "NURSESUMMIT-2026 will be held on November 19–20, 2026, in Dubai, UAE.",
+      "NURSESUMMIT-2027 will be held on Aug 23-24 | 2027, in Dubai, UAE.",
   },
   {
-    question: "What are the key highlights of NURSESUMMIT-2026?",
+    question: "What are the key highlights of NURSESUMMIT-2027?",
     answer:
       "Global keynote sessions, advanced clinical nursing workshops, evidence-based practice discussions, nursing research presentations, leadership forums, panel discussions, innovation showcases, and international networking opportunities.",
   },
   {
-    question: "What topics and tracks are covered at NURSESUMMIT-2026?",
+    question: "What topics and tracks are covered at NURSESUMMIT-2027?",
     answer: (
       <>
         Explore the complete list of conference tracks here:{" "}
@@ -35,7 +35,7 @@ export const faqData = [
           rel="noopener noreferrer"
           className="text-blue-600 underline"
         >
-          NURSESUMMIT-2026 Tracks
+          NURSESUMMIT-2027 Tracks
         </a>
         .
       </>
@@ -87,14 +87,14 @@ export const faqData = [
       "Standard presentation slots are typically 15–20 minutes, including Q&A. Final guidelines will be shared upon abstract acceptance.",
   },
   {
-    question: "Who should attend NURSESUMMIT-2026?",
+    question: "Who should attend NURSESUMMIT-2027?",
     answer:
       "Registered nurses, nurse practitioners, clinical educators, nursing researchers, healthcare professionals, hospital administrators, policy makers, and students involved in nursing practice and education.",
   },
   {
     question: "How many participants are expected?",
     answer:
-      "NURSESUMMIT-2026 is expected to host 150+ international participants, including speakers, delegates, exhibitors, and sponsors.",
+      "NURSESUMMIT-2027 is expected to host 150+ international participants, including speakers, delegates, exhibitors, and sponsors.",
   },
   {
     question: "Can I submit multiple abstracts?",

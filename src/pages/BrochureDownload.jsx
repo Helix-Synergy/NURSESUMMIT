@@ -62,8 +62,8 @@ const BrochureDownload = () => {
         setStatus({ type: "success", message: res.data.message || "Form submitted successfully. Brochure will now download." }); 
         // Trigger brochure download
         const link = document.createElement("a");
-        link.href = "/NURSESUMMIT (1).pdf"; 
-        link.setAttribute("download", "NURSESUMMIT (1).pdf");
+        link.href = "/NURSESUMMIT 2027.pdf"; 
+        link.setAttribute("download", "NURSESUMMIT 2027.pdf");
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);

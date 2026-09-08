@@ -29,7 +29,7 @@ NURSESUMMIT - Panel Members
           Meet Our Distinguished Panel Members
         </h2>
         <p className="w-full md:w-2/3 text-sm md:text-base text-slate-600">
-Leading global nursing leaders, clinicians, educators, and healthcare professionals shaping advanced nursing practice, innovation, and patient-centered care at NURSESUMMIT-2026.
+Leading global nursing leaders, clinicians, educators, and healthcare professionals shaping advanced nursing practice, innovation, and patient-centered care at NURSESUMMIT-2027.
         </p>
       </div>
 
