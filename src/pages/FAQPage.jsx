@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will NURSESUMMIT-2027 take place?",
     answer:
-      "NURSESUMMIT-2027 will be held on Aug 23-24 | 2027, in Dubai, UAE.",
+      "NURSESUMMIT-2027 will be held on November 19–20, 2027, in Dubai, UAE",
   },
   {
     question: "What are the key highlights of NURSESUMMIT-2027?",
